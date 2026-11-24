@@ -23,6 +23,8 @@ brew "libtiff"
 brew "carla"
 # Cross-platform make
 brew "cmake"
+# Dependency manager for Cocoa projects
+brew "cocoapods"
 # Linux virtual machines
 brew "lima"
 # Container runtimes on MacOS (and Linux) with minimal setup
@@ -93,6 +95,8 @@ brew "neovim"
 brew "netcat"
 # Development kit for the Java programming language
 brew "openjdk"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@1.1"
 # Package compiler and linker metadata toolkit
 brew "pkgconf"
 # Protocol buffers (Google's data interchange format)
@@ -125,8 +129,6 @@ brew "zsh"
 brew "hashicorp/tap/terraform-ls", trusted: true
 # Tools for building Android applications
 cask "android-studio"
-# 3D creation suite
-cask "blender@lts"
 # Web browser focusing on privacy
 cask "brave-browser"
 # Web browser focusing on privacy
@@ -139,6 +141,8 @@ cask "enpass"
 cask "firefox@developer-edition"
 # Offline voice-to-text dictation app with AI enhancement
 cask "fluidvoice"
+# UI toolkit for building applications for mobile, web and desktop
+cask "flutter"
 cask "font-fira-code"
 cask "font-jetbrains-mono"
 cask "font-zed-mono"
@@ -176,6 +180,10 @@ cask "steam"
 cask "stremio"
 # Real time file synchronisation software
 cask "syncthing-app"
+# Minimal GUI for AI code agents
+cask "t3-code"
+# Menu bar manager
+cask "thaw"
 # Unpacks archive files
 cask "the-unarchiver"
 # Virtual machines UI using QEMU
@@ -190,8 +198,10 @@ cask "whatsapp"
 cask "whisky"
 # Multiplayer code editor
 cask "zed"
+cargo "ai-usage", source: "https://github.com/rcelha/ai-usage"
 cargo "bacon"
 cargo "cargo-binstall"
+cargo "cargo-deny"
 cargo "cargo-llvm-cov"
 cargo "cargo-nextest"
 cargo "cargo-readme"
@@ -205,4 +215,3 @@ cargo "tealdeer"
 uv "keyring"
 uv "pybritive"
 npm "corepack"
-npm "release-please"
