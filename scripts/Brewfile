@@ -139,14 +139,17 @@ cask "bruno"
 cask "enpass"
 # Web browser
 cask "firefox@developer-edition"
-# Offline voice-to-text dictation app with AI enhancement
-cask "fluidvoice"
 # UI toolkit for building applications for mobile, web and desktop
 cask "flutter"
+# Monospaced coding typeface with ligatures for programming operators
 cask "font-fira-code"
+# Monospaced coding face with a tall lowercase and programming ligatures
 cask "font-jetbrains-mono"
+# Monospaced Iosevka variant for the Zed editor
 cask "font-zed-mono"
+# Zed Mono patched with Nerd Fonts developer icons
 cask "font-zed-mono-nerd-font"
+# Proportional Iosevka variant for the Zed editor
 cask "font-zed-sans"
 # Free and open-source image editor
 cask "gimp"
