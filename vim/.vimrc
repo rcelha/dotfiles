@@ -4,7 +4,6 @@ set encoding=utf8
 set t_Co=256
 " set background=dark
 
-syntax on
 " tab as space
 set expandtab
 set modeline
@@ -78,6 +77,7 @@ set wildmenu
 
 " Turn on filetype
 filetype plugin indent on
+syntax on
 
 " Spelling config
 hi clear SpellBad
