@@ -4,7 +4,7 @@
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
 
-[ -d ~/.vite-plus ] && source "$HOME/.vite-plus/env"
+[ -f ~/.config/vite-plus/env ] && source ~/.config/vite-plus/env 
 
 # bun completions                                                                   
 [ -s "${HOME}/.bun/_bun" ] && source "${HOME}/.bun/_bun"
